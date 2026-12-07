@@ -1,0 +1,22 @@
+{
+  "name": "rizline-chinese-wiki-skills",
+  "owner": {
+    "name": "Rizline Chinese Wiki",
+    "url": "https://rizwiki.cn"
+  },
+  "metadata": {
+    "description": "Official Agent Skills (SKILL.md) and Read-Only MCP integration guide for Rizline中文维基 (rizwiki.cn).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rizwiki",
+      "description": "Query, filter, and fact-check Rizline中文维基 (rizwiki.cn) via its read-only MediaWiki MCP server, Cargo Songs database, and MediaWiki API.",
+      "source": "./skills/rizwiki",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
